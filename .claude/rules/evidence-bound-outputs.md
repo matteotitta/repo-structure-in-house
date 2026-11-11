@@ -1,6 +1,6 @@
 # Rule — evidence-bound outputs (quote, or lower confidence)
 
-When producing any output from a transcript or call recording (e.g., `/win-loss-analysis`), every claim, score, or recommendation cites a verbatim (or near-verbatim) quote with speaker attribution — or it lowers its confidence. No invented evidence.
+When producing any output from a transcript or call recording, every claim, score, or recommendation cites a verbatim (or near-verbatim) quote with speaker attribution — or it lowers its confidence. No invented evidence.
 
 If the output isn't derived from a transcript, this rule is silent.
 

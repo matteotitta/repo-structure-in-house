@@ -5,7 +5,7 @@ This is a marketing workspace for one company. Read this file first.
 ## Before you write anything
 
 1. Read the relevant files in `context/`: at least `icp/`, `positioning/` and `messaging/`, plus `brand/` for anything public.
-2. If a context file you need is empty, say so and offer to run the skill that fills it. Don't invent the missing facts.
+2. If a context file you need is empty, say so and offer to help fill it in the shape of `example/pulse-analytics/`. Don't invent the missing facts.
 3. Save work to `outputs/<lane>/` and name files `MMYY-topic.md`, for example `1026-launch-plan.md`.
 
 ## House rules
