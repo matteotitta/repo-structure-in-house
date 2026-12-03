@@ -8,6 +8,8 @@ The folder layout that gives Claude Code your company's context before it writes
 
 ---
 
+![repo-structure-in-house](.github/social-card.png)
+
 ## Start in three steps
 
 1. **Create your copy.** Click *Use this template* above, or run:
